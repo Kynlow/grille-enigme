@@ -1,0 +1,16 @@
+body {
+	background-color: black;
+}
+
+main {
+	width: 300px;
+	display: grid;
+	grid-template-rows: 100px 100px 100px;
+	grid-template-columns: 1fr 1fr 1fr;
+}
+.red {
+    background-color: red;
+}
+.green {
+    background-color: green;
+}
